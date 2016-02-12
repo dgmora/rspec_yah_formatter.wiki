@@ -1,6 +1,3 @@
-Changelog and TODO list
-
-
 # TODO
 - Use rspec metadata for the screenshots
 - In the report, hide `img` screenshot if there's no image
